@@ -29,6 +29,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**String-Resonance Synth (弦键共鸣)**](https://github.com/cw-logic/string-resonance-synth) | 32-voice pure-FPGA synthesizer (National 2nd Prize, Team Lead) with Hall keys, IR strings & custom CAD enclosure | Verilog · Gowin · SolidWorks |
+| [**Circuit Model Explorer (电路模型探究装置)**](https://github.com/cw-logic/circuit-model-explorer) | MSP430 circuit model explorer with FFT sweep learning & IFFT waveform replication | C · MSP430 · FFT · AD9959 |
 | **SOPC System** | Custom SOPC design with peripheral integration | FPGA · SOPC |
 | **Spectrum Analyzer** | Real-time spectrum analysis on FPGA | Verilog · FFT/DSP |
 
