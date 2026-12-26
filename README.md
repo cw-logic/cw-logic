@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there, I'm Caiwei Zhao 👋
 
-<!--
-**cw-logic/cw-logic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Junior in Communication Engineering at **Hubei University**
+🔧 Passionate about **FPGA & Embedded Hardware Design**
+📍 Based in Wuhan · Seeking long-term internship in **Shenzhen**
 
-Here are some ideas to get you started:
+## 💼 Internship Availability
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🟢 **Available from January 2027** · Long-term on-site internship in **Shenzhen**
+🎯 Target: **FPGA / Embedded Hardware / Digital IC** internship positions
+
+## 🛠 Tech Stack
+
+![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square&logoColor=white)
+![FPGA](https://img.shields.io/badge/FPGA-Digital%20Design-red?style=flat-square)
+![Gowin](https://img.shields.io/badge/Toolchain-Gowin%20EDA-orange?style=flat-square)
+![C](https://img.shields.io/badge/C-Language-lightgrey?style=flat-square&logo=c&logoColor=white)
+
+- **HDL & Timing**: Verilog, timing constraints, RTL design & simulation
+- **FPGA Toolchain**: Gowin EDA (GW5AST-138 and related devices)
+- **Interfaces**: UART, SPI, I2C
+- **Domain**: Audio synthesis, SOPC systems, spectrum analysis
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| **String-Resonance Synthesizer** | FPGA-based string resonance audio synthesizer | Verilog · Gowin |
+| **SOPC System** | Custom SOPC design with peripheral integration | FPGA · SOPC |
+| **Spectrum Analyzer** | Real-time spectrum analysis on FPGA | Verilog · FFT/DSP |
+
+> *(Project repository links coming soon — replacing this table with links as repos go live.)*
+
+## 🏆 Honors & Awards
+
+- National Second Prize — FPGA / Electronic Design Competition
+- National Third Prize — FPGA-related Competition
+- Provincial Third Prize — FPGA-related Competition
+- Top 10% in major (Rank 12 / 112, GPA 87.36)
+
+## 📫 Get in Touch
+
+- 📧 Email: m15925514128@163.com
+- 🐙 GitHub: [@cw-logic](https://github.com/cw-logic)
