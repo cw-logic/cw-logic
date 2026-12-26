@@ -15,9 +15,12 @@
 ![FPGA](https://img.shields.io/badge/FPGA-Digital%20Design-red?style=flat-square)
 ![Gowin](https://img.shields.io/badge/Toolchain-Gowin%20EDA-orange?style=flat-square)
 ![C](https://img.shields.io/badge/C-Language-lightgrey?style=flat-square&logo=c&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-Microcontroller-blue?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![MSP430](https://img.shields.io/badge/MSP430-MCU-red?style=flat-square&logo=texasinstruments&logoColor=white)
 
 - **HDL & Timing**: Verilog, timing constraints, RTL design & simulation
 - **FPGA Toolchain**: Gowin EDA (GW5AST-138 and related devices)
+- **MCU & Embedded**: STM32, MSP430, C programming
 - **Interfaces**: UART, SPI, I2C
 - **Domain**: Audio synthesis, SOPC systems, spectrum analysis
 
