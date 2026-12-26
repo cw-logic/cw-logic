@@ -28,15 +28,15 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| **String-Resonance Synthesizer** | FPGA-based string resonance audio synthesizer | Verilog · Gowin |
+| [**String-Resonance Synth (弦键共鸣)**](https://github.com/cw-logic/string-resonance-synth) | 32-voice pure-FPGA synthesizer (National 2nd Prize, Team Lead) with Hall keys, IR strings & custom CAD enclosure | Verilog · Gowin · SolidWorks |
 | **SOPC System** | Custom SOPC design with peripheral integration | FPGA · SOPC |
 | **Spectrum Analyzer** | Real-time spectrum analysis on FPGA | Verilog · FFT/DSP |
 
-> *(Project repository links coming soon — replacing this table with links as repos go live.)*
+> *(SOPC System & Spectrum Analyzer repositories coming soon.)*
 
 ## 🏆 Honors & Awards
 
-- National Second Prize — FPGA / Electronic Design Competition
+- **National Second Prize (全国二等奖)**, National College Student Embedded Chip and System Design Competition — FPGA Innovation Design Track (**Team Lead**)
 - National Third Prize — FPGA-related Competition
 - Provincial Third Prize — FPGA-related Competition
 - Top 10% in major (Rank 12 / 112, GPA 87.36)
