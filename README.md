@@ -34,6 +34,7 @@
 | [**Capacitance & Inductance Measurer (电容电感测量装置)**](https://github.com/cw-logic/capind-measure) | MSP430 auto-balancing-bridge LCR meter: DDS excitation, simultaneous ADC, single-bin DFT, OSL calibration | C · MSP430 · AD9910 · AD7606 |
 | [**Spectrum Analyzer (频谱分析仪)**](https://github.com/cw-logic/spectrum-analyzer) | MSP430 dual-mode spectrum analyzer: 20.48 ksps & 2.048 Msps equivalent-time sampling with clock-drift compensation | C · MSP430 · FFT · AD823 |
 | [**Harmonic Signal Synthesizer (谐波信号合成器)**](https://github.com/cw-logic/harmonic-signal-synthesizer) | MSP430 9-harmonic waveform synthesizer: dual-buffered wave table in FRAM, Bessel LPF, relay π-attenuator, phase predistortion LUT | C · MSP430 · DDS · Multisim |
+| [**Signal Distortion (THD) Meter (信号失真度测量装置)**](https://github.com/cw-logic/thd-measurement) | MSP430 THD meter with internal-ADC coherent undersampling, equal-precision frequency meter, single-bin DFT & Android app | C · MSP430 · DFT · Android |
 
 
 ## 🏆 Honors & Awards
