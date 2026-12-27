@@ -30,7 +30,7 @@
 |---|---|---|
 | [**String-Resonance Synth (弦键共鸣)**](https://github.com/cw-logic/string-resonance-synth) | 32-voice pure-FPGA synthesizer (National 2nd Prize, Team Lead) with Hall keys, IR strings & custom CAD enclosure | Verilog · Gowin · SolidWorks |
 | [**Circuit Model Explorer (电路模型探究装置)**](https://github.com/cw-logic/circuit-model-explorer) | MSP430 circuit model explorer with FFT sweep learning & IFFT waveform replication | C · MSP430 · FFT · AD9959 |
-| **SOPC System** | Custom SOPC design with peripheral integration | FPGA · SOPC |
+| [**SOPC DDS Analyzer (信号发生器与谐波分析仪)**](https://github.com/cw-logic/sopc-dds-analyzer) | Nios II SOPC with custom Avalon-MM DDS & dual-bin DFT harmonic analyzer | Verilog · Qsys · C |
 | **Spectrum Analyzer** | Real-time spectrum analysis on FPGA | Verilog · FFT/DSP |
 
 > *(SOPC System & Spectrum Analyzer repositories coming soon.)*
